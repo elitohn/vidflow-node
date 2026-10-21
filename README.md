@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:0F172A,55:164E63,100:0891B2&text=VidFlow&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=V%C3%ADdeos%2C%20Vite%20e%20Axios&descAlignY=61&descSize=15" alt="Capa do projeto VidFlow" width="100%" />
+
+![Tecnologia](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square) ![Idioma](https://img.shields.io/badge/documentação-pt--BR-0891B2?style=flat-square) ![Tipo](https://img.shields.io/badge/projeto-de%20estudo-334155?style=flat-square)
+
+</div>
+
 # VidFlow
 
 Catálogo de vídeos com interface web, busca textual e filtros por categoria. Desenvolvido com **JavaScript, Vite, Axios e JSON Server**.
